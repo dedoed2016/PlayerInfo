@@ -1,0 +1,14 @@
+name: PlayerInfo
+version: 1.0
+main: org.example.playerinfo.PlayerInfo
+api-version: '26.1'
+commands:
+  infoban:
+    description: Показывает кол-во забаненых и их источник
+    usage: /infoban
+  info:
+    description: Показывает информацию об игроке
+    usage: /info <игрок>
+  legend:
+    description: Показывает кол-во игроков которые не забанены и наиграли больше определённого времени на сервере на сервере
+    usage: /legend
